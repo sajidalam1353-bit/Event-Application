@@ -1,0 +1,6 @@
+{
+  "name": "Jewellery Production & Inventory Planner",
+  "description": "An enterprise-grade production planning, stone spec tracking, and job kitting management ledger synchronized with Microsoft SharePoint Lists via Graph API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
